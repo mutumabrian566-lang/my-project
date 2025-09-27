@@ -1,0 +1,131 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Forum&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: "Poppins", Arial, Helvetica, sans-serif;
+    background-color: lightgray;
+}
+header{
+    grid-template-columns: auto 1fr;
+    display: grid;
+    background-color: #fff;
+    align-items: center;
+    margin: 20px auto;
+    padding: 10px 20px;
+    justify-content: center;
+    max-width: 120ppx;
+    width: 100%;
+    border-radius: 8px;
+}
+h1{
+   grid-column: span 1; 
+   font-size: 28px;
+   font-weight: bold;
+    margin: 0 20px;
+}
+nav{
+    grid-column: 2/ 7;
+    justify-self: end;
+    align-items: center;
+    justify-content: space-between;
+    
+
+}
+a{
+    text-decoration: none;
+    padding: 20px 20px;
+    color: #333;
+}
+a:hover{
+    color: blue;
+}
+.btn{
+    padding: 10px 10px;
+    
+    border: none;
+    border-radius: 8px;
+    background-color: blue;
+    color: #fff;
+    font-weight: bold;
+    font-size: 15px;
+    cursor: pointer;
+}
+.btn:hover{
+    background-color: green;
+    transition: 0s;
+}
+main{
+    margin: auto 80px;
+    max-width: 1400px;
+    
+}
+.About{
+    gap: 20px;
+    display: grid;
+    margin: 60px auto;
+    grid-template-columns: 1fr auto 1fr;
+}
+.About h2{
+    grid-column: 1/ 2;
+    text-align: center;
+    align-self: center;
+}
+.About img{
+    grid-column: 2/ 3;
+    height: 100vh;
+    border-radius: 8px;
+}
+.About p{
+    padding: 10px;
+    text-align: center;
+    align-self: center;
+    font-size: 28px;
+    color: #333;
+    border: 2px solid #fff;
+}
+.div{
+    grid-template-columns: 1fr 2fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+    display: grid;
+    gap: 20px;
+    
+    height: 100vh
+}
+.div h2{
+    grid-column: 1;
+    grid-row: 2;
+    
+    align-self: center;
+    justify-self: center;
+}
+
+
+.div img {
+    border-radius: 3px solid #fff;
+  grid-column: 3; 
+  grid-row: 2;
+  align-self: center;
+  justify-self: center;
+  max-width: 100%;
+  height: auto;
+}
+.div p:nth-of-type(1) {
+  grid-column: 2;
+  grid-row: 1;
+  align-self: start;
+}
+
+.div p:nth-of-type(2) {
+  grid-column: 2;
+  grid-row: 2;
+  align-self: center;
+}
+
+.div p:nth-of-type(3) {
+  grid-column: 2;
+  grid-row: 3;
+  align-self: end;
+}

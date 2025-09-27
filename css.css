@@ -1,0 +1,48 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+header{
+    display: flex;
+    background-color: lightgray;
+    justify-content: space-between;
+    align-items: center;
+}
+a{
+    text-decoration: none;
+    color: #333;
+    padding: 0 30px;
+}
+
+a:hover{
+    color: #fff;
+  position: relative;      /* so ::after stays under this link */
+  text-decoration: none;   /* remove default underline */
+  
+  
+}
+
+/* create the hidden yellow line */
+a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;               /* place at bottom */
+  width: 0;                /* start hidden */
+  height: 2px;
+  background: yellow;
+  transition: width 0.3s ease; /* smooth animation */
+}
+
+/* when hover → expand the line */
+a:hover::after {
+  width: 100%;
+}
+
+/* optional: change text color on hover 
+a:hover {
+  color: orange;
+}
+*/
